@@ -71,7 +71,7 @@ const FriendsPage = () => {
               return (
                 <div
                   key={user._id}
-                  className="card bg-base-200 hover:shadow-lg transition-all duration-300"
+                  className="card bg-blue-300 hover:shadow-lg transition-all duration-300"
                 >
                   <div className="card-body p-5 space-y-4">
                     <div className="flex items-center gap-3">

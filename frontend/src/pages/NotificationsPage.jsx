@@ -45,12 +45,12 @@ const NotificationsPage = () => {
                   {incomingRequests.map((request) => (
                     <div
                       key={request._id}
-                      className="card bg-base-200 shadow-sm hover:shadow-md transition-shadow"
+                      className="card bg-blue-200 shadow-sm hover:shadow-md transition-shadow"
                     >
                       <div className="card-body p-4">
                         <div className="flex items-center justify-between">
                           <div className="flex items-center gap-3">
-                            <div className="avatar w-14 h-14 rounded-full bg-base-300">
+                            <div className="avatar w-14 h-14 rounded-full bg-blue-200">
                               <img src={request.sender.profilePic} alt={request.sender.fullName} />
                             </div>
                             <div>
@@ -91,7 +91,7 @@ const NotificationsPage = () => {
 
                 <div className="space-y-3">
                   {acceptedRequests.map((notification) => (
-                    <div key={notification._id} className="card bg-base-200 shadow-sm">
+                    <div key={notification._id} className="card bg-blue-200 shadow-sm">
                       <div className="card-body p-4">
                         <div className="flex items-start gap-3">
                           <div className="avatar mt-1 size-10 rounded-full">
